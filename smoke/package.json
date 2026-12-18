@@ -8,7 +8,7 @@
 	"devDependencies": {
 		"@shun-shobon/oxfmt-config": "workspace:*",
 		"@shun-shobon/oxlint-config": "workspace:*",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009"
